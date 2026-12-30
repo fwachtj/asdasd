@@ -1,0 +1,11 @@
+.git
+.vercel
+__pycache__
+*.pyc
+.env
+.env.*
+state
+respaldo
+progreso_*.json
+errores.txt
+diagnostico.txt
